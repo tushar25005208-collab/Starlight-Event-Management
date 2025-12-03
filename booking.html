@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Your Event | Starlight Events</title>
+  <style>
+    body { margin:0; font-family:'Segoe UI',Arial,sans-serif; background: #f8f9fa;}
+    header, footer { background: #182848; color:#fff; text-align:center; padding: 24px;}
+    nav { background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%); padding: 13px 0; text-align:center;}
+    nav a { color:#fff; text-decoration:none; margin:0 32px; font-weight:600;}
+    main { max-width:1000px; margin:40px auto; padding:22px;}
+    form { background:#fff; border-radius:16px; box-shadow:0 3px 14px #2575fc33; padding:32px 28px;}
+    label {display:block; margin:14px 0 6px; font-weight:600; color:#2575fc;}
+    input, select, textarea {width:100%; padding:8px; border:1px solid #ddd; border-radius:4px; margin-bottom:8px; font-size:1em;}
+    textarea { min-height: 60px;}
+    button { background: #6a11cb; color:#fff; border:none; padding:12px 27px; font-weight:bold; border-radius:7px; margin-top:15px;}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Book Your Event</h1>
+</header>
+<nav>
+  <a href="index.html">Events</a>
+  <a href="booking.html">Booking</a>
+  <a href="testimonials.html">Testimonials</a>
+</nav>
+<main>
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" placeholder="Your name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="your@email.com">
+
+    <label for="event">Select Event:</label>
+    <select id="event">
+      <option>Dream Wedding Gala</option>
+      <option>Corporate Success Summit</option>
+      <option>Kidz Carnival Extravaganza</option>
+      <option>Music Under The Stars</option>
+      <option>Charity Gala Night</option>
+    </select>
+
+    <label for="date">Preferred Date:</label>
+    <input type="date" id="date">
+
+    <label for="details">Additional Details:</label>
+    <textarea id="details" placeholder="Your requirements or questions"></textarea>
+
+    <button type="submit">Submit Booking</button>
+  </form>
+</main>
+<footer>
+  &copy; 2025 Starlight Events &nbsp;|&nbsp; Contact us for custom celebrations
+</footer>
+</body>
+</html>
